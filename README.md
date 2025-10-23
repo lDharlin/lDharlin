@@ -7,7 +7,7 @@
 😄 Me divirto com o que ainda não entendo. Novos produtos, estilos de colaboração, linguagens de programação, ambientes, pessoas... gosto de estar exposto ao que é diferente e ter a oportunidade de compreendê-lo.
 
 ### Base de conhecimento ###
-🤔 Estou trabalhando em um projeto pessoal onde escrevo sobre alguns tópicos que considero relevantes para área de qualidade, apenas com o desejo de contribuir com a Disciplina que eu amo: a Qualidade!
+:hammer: Estou trabalhando em um projeto pessoal onde escrevo sobre alguns tópicos que considero relevantes para área de qualidade, apenas com o desejo de contribuir com a Disciplina que eu amo: a Qualidade!
 
-Dá uma lida no repositório e me diz o que achou!
-[Base de conhecimento em Qualidade de Software](aa)
+:book: Dá uma lida no repositório e me diz o que achou!
+[Base de conhecimento em Qualidade de Software](aa)        
